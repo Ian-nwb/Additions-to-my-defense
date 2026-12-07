@@ -1,4 +1,4 @@
-# Additions-to-my-defense
+# Additions-to-my-defense (Deployment Down)
 
 Interactive educational micro-site titled: **Additions to My Defense: The Legalistic Mind of Dr. José Rizal** (*Adiciones a Mi Defensa*, December 26, 1896).
 
